@@ -1,13 +1,67 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1100" height="470" viewBox="0 0 1100 470" role="img" aria-labelledby="title desc">
-<title id="title">Blueprint CAD Language Stack</title>
-<desc id="desc">Automatically generated from GitHub repository language statistics. Run the workflow for the first live update.</desc>
-<defs><pattern id="g" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#193858" stroke-width=".7"/></pattern><linearGradient id="p" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b2038"/><stop offset="1" stop-color="#0b1728"/></linearGradient></defs>
-<rect x="8" y="8" width="1084" height="454" rx="5" fill="url(#p)" stroke="#58a6ff" stroke-width="1.5"/><rect x="9" y="9" width="1082" height="452" rx="5" fill="url(#g)"/>
-<g stroke="#58a6ff" fill="none"><path d="M8 38V8H38M1062 8h30v30M8 432v30h30M1062 462h30v-30"/><circle cx="25" cy="25" r="5"/><circle cx="1075" cy="25" r="5"/></g>
-<text x="44" y="48" fill="#58a6ff" font-family="monospace" font-size="12" letter-spacing="2">SEC. 04-A // REPOSITORY INTELLIGENCE</text>
-<text x="44" y="100" fill="#e6edf3" font-family="Arial" font-size="29" font-weight="700">LANGUAGE STACK</text>
-<text x="46" y="132" fill="#8ba9c5" font-family="monospace" font-size="13">WAITING FOR FIRST AUTOMATED UPDATE</text>
-<text x="46" y="190" fill="#e6edf3" font-family="monospace" font-size="15">GitHub Actions will fetch your repository language statistics.</text>
-<text x="46" y="220" fill="#8ba9c5" font-family="monospace" font-size="12">Open Actions → Update Blueprint Language Stack → Run workflow</text>
-<path d="M42 421H1058" stroke="#315778" stroke-dasharray="5 5"/><text x="45" y="444" fill="#8ba9c5" font-family="monospace" font-size="10">DATA SOURCE: GITHUB REST API</text><text x="1054" y="444" fill="#58a6ff" font-family="monospace" font-size="10" text-anchor="end">ADITYAMMANTRI // AI-ML</text>
+<title id="title">Aditya Mantri - Blueprint CAD Language Analytics</title>
+<desc id="desc">Automatically generated language distribution across original, non-archived public repositories.</desc>
+<defs>
+ <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#193858" stroke-width=".7" opacity=".58"/></pattern>
+ <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b2038"/><stop offset="1" stop-color="#0b1728"/></linearGradient>
+</defs>
+<rect x="8" y="8" width="1084" height="454" rx="5" fill="url(#panel)" stroke="#58a6ff" stroke-width="1.5"/>
+<rect x="9" y="9" width="1082" height="452" rx="5" fill="url(#grid)"/>
+<g stroke="#58a6ff" fill="none" opacity=".9" stroke-width="1.2">
+ <path d="M8 38V8H38 M1062 8H1092V38 M8 432V462H38 M1062 462H1092V432"/>
+ <circle cx="25" cy="25" r="5"/><path d="M17 25h16M25 17v16"/>
+ <circle cx="1075" cy="25" r="5"/><path d="M1067 25h16M1075 17v16"/>
+ <circle cx="25" cy="445" r="5"/><path d="M17 445h16M25 437v16"/>
+ <circle cx="1075" cy="445" r="5"/><path d="M1067 445h16M1075 437v16"/>
+</g>
+<text x="44" y="48" fill="#58a6ff" font-size="12" font-family="monospace" font-weight="400" letter-spacing="2">SEC. 04-A // REPOSITORY INTELLIGENCE</text>
+<text x="44" y="88" fill="#e6edf3" font-size="29" font-family="Arial, sans-serif" font-weight="700">LANGUAGE STACK</text>
+<text x="46" y="111" fill="#8ba9c5" font-size="11" font-family="monospace" font-weight="400" letter-spacing="1">REPOSITORY-WEIGHTED TECHNOLOGY DISTRIBUTION</text>
+<text x="1054" y="43" fill="#58a6ff" font-size="12" font-family="monospace" font-weight="400" text-anchor="end">STACK.SCAN / LIVE</text>
+<text x="1054" y="64" fill="#8ba9c5" font-size="10" font-family="monospace" font-weight="400" text-anchor="end">22 REPOSITORIES // 2026-12-14 05:43 UTC</text>
+<path d="M42 132H1058" stroke="#315778" stroke-dasharray="5 5"/>
+<text x="45" y="151" fill="#58a6ff" font-family="monospace" font-size="12">01</text>
+<circle cx="78" cy="146" r="5" fill="#f0883e"/>
+<text x="96" y="151" fill="#e6edf3" font-size="15" font-family="Arial, sans-serif" font-weight="700">Jupyter Notebook</text>
+<text x="1053" y="151" fill="#f0883e" font-size="14" font-family="monospace" font-weight="700" text-anchor="end">89.44%</text>
+<rect x="96" y="164" width="900" height="10" rx="5" fill="#263d50"/>
+<rect x="96" y="164" width="804.98" height="10" rx="5" fill="#f0883e"/>
+<path d="M96 189H996" stroke="#24415c" stroke-width=".6"/>
+<text x="45" y="196" fill="#58a6ff" font-family="monospace" font-size="12">02</text>
+<circle cx="78" cy="191" r="5" fill="#f05b45"/>
+<text x="96" y="196" fill="#e6edf3" font-size="15" font-family="Arial, sans-serif" font-weight="700">HTML</text>
+<text x="1053" y="196" fill="#f05b45" font-size="14" font-family="monospace" font-weight="700" text-anchor="end">6.67%</text>
+<rect x="96" y="209" width="900" height="10" rx="5" fill="#263d50"/>
+<rect x="96" y="209" width="60.06" height="10" rx="5" fill="#f05b45"/>
+<path d="M96 234H996" stroke="#24415c" stroke-width=".6"/>
+<text x="45" y="241" fill="#58a6ff" font-family="monospace" font-size="12">03</text>
+<circle cx="78" cy="236" r="5" fill="#58a6ff"/>
+<text x="96" y="241" fill="#e6edf3" font-size="15" font-family="Arial, sans-serif" font-weight="700">Python</text>
+<text x="1053" y="241" fill="#58a6ff" font-size="14" font-family="monospace" font-weight="700" text-anchor="end">3.32%</text>
+<rect x="96" y="254" width="900" height="10" rx="5" fill="#263d50"/>
+<rect x="96" y="254" width="29.86" height="10" rx="5" fill="#58a6ff"/>
+<path d="M96 279H996" stroke="#24415c" stroke-width=".6"/>
+<text x="45" y="286" fill="#58a6ff" font-family="monospace" font-size="12">04</text>
+<circle cx="78" cy="281" r="5" fill="#3fb6bd"/>
+<text x="96" y="286" fill="#e6edf3" font-size="15" font-family="Arial, sans-serif" font-weight="700">TypeScript</text>
+<text x="1053" y="286" fill="#3fb6bd" font-size="14" font-family="monospace" font-weight="700" text-anchor="end">0.30%</text>
+<rect x="96" y="299" width="900" height="10" rx="5" fill="#263d50"/>
+<rect x="96" y="299" width="5.00" height="10" rx="5" fill="#3fb6bd"/>
+<path d="M96 324H996" stroke="#24415c" stroke-width=".6"/>
+<text x="45" y="331" fill="#58a6ff" font-family="monospace" font-size="12">05</text>
+<circle cx="78" cy="326" r="5" fill="#e3aa43"/>
+<text x="96" y="331" fill="#e6edf3" font-size="15" font-family="Arial, sans-serif" font-weight="700">Java</text>
+<text x="1053" y="331" fill="#e3aa43" font-size="14" font-family="monospace" font-weight="700" text-anchor="end">0.16%</text>
+<rect x="96" y="344" width="900" height="10" rx="5" fill="#263d50"/>
+<rect x="96" y="344" width="5.00" height="10" rx="5" fill="#e3aa43"/>
+<path d="M96 369H996" stroke="#24415c" stroke-width=".6"/>
+<text x="45" y="376" fill="#58a6ff" font-family="monospace" font-size="12">06</text>
+<circle cx="78" cy="371" r="5" fill="#a78bfa"/>
+<text x="96" y="376" fill="#e6edf3" font-size="15" font-family="Arial, sans-serif" font-weight="700">CSS</text>
+<text x="1053" y="376" fill="#a78bfa" font-size="14" font-family="monospace" font-weight="700" text-anchor="end">0.06%</text>
+<rect x="96" y="389" width="900" height="10" rx="5" fill="#263d50"/>
+<rect x="96" y="389" width="5.00" height="10" rx="5" fill="#a78bfa"/>
+<path d="M42 421H1058" stroke="#315778" stroke-dasharray="5 5"/>
+<text x="45" y="444" fill="#8ba9c5" font-size="10" font-family="monospace" font-weight="400">DATA SOURCE: GITHUB REST API // ORIGINAL PUBLIC REPOSITORIES</text>
+<text x="1054" y="444" fill="#58a6ff" font-size="10" font-family="monospace" font-weight="400" text-anchor="end">ADITYAMMANTRI // AI-ML</text>
 </svg>
