@@ -1,3 +1,4 @@
+
 # 👨‍💻 Aditya Mantri | AI & Machine Learning
 
 <p>
@@ -145,20 +146,14 @@
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=adityammantri&theme=github-dark&mode=dark" alt="GitHub Stats" width="49%">
-  <img src="https://streak-stats.demolab.com/?user=adityammantri&theme=nightowl&hide_border=true&cache_seconds=86400" alt="GitHub Streak" width="49%">
+  <img src="https://www.gitskins.com/api/section/stats?username=adityammantri&theme=github-dark&mode=dark" alt="GitHub Stats" height="190">
+  <img src="https://streak-stats.demolab.com/?user=adityammantri&theme=nightowl&hide_border=true&cache_seconds=86400" alt="GitHub Streak" height="190">
 </p>
 
 ### Most Used Languages
 
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stack?username=adityammantri&theme=github-dark&mode=dark" alt="Top Languages" width="70%">
-</p>
-
-### GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=adityammantri&theme=darkhub&no-frame=true&no-bg=true&margin-w=8" alt="GitHub Trophies" width="100%">
 </p>
 
 ---
