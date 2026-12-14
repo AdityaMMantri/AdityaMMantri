@@ -1,4 +1,3 @@
-
 # 👨‍💻 Aditya Mantri | AI & Machine Learning
 
 <p>
@@ -30,6 +29,8 @@
     </picture>
   </a>
 </p>
+
+---
 
 ## 👨‍💻 About Me
 
@@ -113,47 +114,53 @@
       <img src="https://www.gitskins.com/api/section/skin-card?username=adityammantri&skin=blueprint-cad&i=0&r=Bifrost-Cyber&mode=light" alt="Bifrost-Cyber" width="49%">
     </picture>
   </a>&nbsp;
-  <a href="https://github.com/AdityaMMantri/Machine-Learning-From-Scratch">
+  <a href="https://github.com/AdityaMMantri/DeepFake-Detection">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=adityammantri&skin=blueprint-cad&i=1&r=Machine-Learning-From-Scratch&mode=dark">
-      <img src="https://www.gitskins.com/api/section/skin-card?username=adityammantri&skin=blueprint-cad&i=1&r=Machine-Learning-From-Scratch&mode=light" alt="Machine-Learning-From-Scratch" width="49%">
+      <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=adityammantri&skin=blueprint-cad&i=1&r=DeepFake-Detection&mode=dark">
+      <img src="https://www.gitskins.com/api/section/skin-card?username=adityammantri&skin=blueprint-cad&i=1&r=DeepFake-Detection&mode=light" alt="DeepFake-Detection" width="49%">
     </picture>
   </a>
 </p>
 
 <p>
-  <a href="https://github.com/AdityaMMantri/Kaggle-House-Price-Prediction">
+  <a href="https://github.com/AdityaMMantri/Machine-Learning-From-Scratch">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=adityammantri&skin=blueprint-cad&i=2&r=Kaggle-House-Price-Prediction&mode=dark">
-      <img src="https://www.gitskins.com/api/section/skin-card?username=adityammantri&skin=blueprint-cad&i=2&r=Kaggle-House-Price-Prediction&mode=light" alt="Kaggle-House-Price-Prediction" width="49%">
+      <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=adityammantri&skin=blueprint-cad&i=2&r=Machine-Learning-From-Scratch&mode=dark">
+      <img src="https://www.gitskins.com/api/section/skin-card?username=adityammantri&skin=blueprint-cad&i=2&r=Machine-Learning-From-Scratch&mode=light" alt="Machine-Learning-From-Scratch" width="49%">
     </picture>
   </a>&nbsp;
-  <a href="https://github.com/AdityaMMantri/Streamlit__A">
+  <a href="https://github.com/AdityaMMantri/Kaggle-House-Price-Prediction">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=adityammantri&skin=blueprint-cad&i=3&r=Streamlit__A&mode=dark">
-      <img src="https://www.gitskins.com/api/section/skin-card?username=adityammantri&skin=blueprint-cad&i=3&r=Streamlit__A&mode=light" alt="Streamlit__A" width="49%">
+      <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=adityammantri&skin=blueprint-cad&i=3&r=Kaggle-House-Price-Prediction&mode=dark">
+      <img src="https://www.gitskins.com/api/section/skin-card?username=adityammantri&skin=blueprint-cad&i=3&r=Kaggle-House-Price-Prediction&mode=light" alt="Kaggle-House-Price-Prediction" width="49%">
     </picture>
   </a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/AdityaMMantri/DeepFake-Detection">DeepFake Detection</a> ·
-  <a href="https://github.com/AdityaMMantri/College-Companion">College Companion</a>
-</p>
-
 ---
 
-## 📊 GitHub Analytics
+## 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=adityammantri&theme=github-dark&mode=dark" alt="GitHub Stats" height="190">
-  <img src="https://streak-stats.demolab.com/?user=adityammantri&theme=nightowl&hide_border=true&cache_seconds=86400" alt="GitHub Streak" height="190">
+  <img
+    src="https://streak-stats.demolab.com/?user=AdityaMMantri&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=9FBAD0&dates=9FBAD0&currStreakNum=E6EDF3&sideNums=58A6FF"
+    alt="GitHub Total Contributions, Current Streak and Longest Streak"
+    width="85%">
+</p>
+
+<p align="center">
+  <img
+    src="https://komarev.com/ghpvc/?username=AdityaMMantri&label=PROFILE+VIEWS&color=0e223a&style=for-the-badge"
+    alt="GitHub Profile Views">
 </p>
 
 ### Most Used Languages
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=adityammantri&theme=github-dark&mode=dark" alt="Top Languages" width="70%">
+  <img
+    src="./assets/language-stack.svg"
+    alt="Automatically updated Blueprint CAD language analytics"
+    width="100%">
 </p>
 
 ---

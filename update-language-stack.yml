@@ -1,0 +1,44 @@
+name: Update Blueprint Language Stack
+
+on:
+  schedule:
+    # Daily at 00:00 India Standard Time (18:30 UTC).
+    - cron: "30 18 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-language-stack
+  cancel-in-progress: false
+
+jobs:
+  update-language-stack:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Generate language stack SVG from GitHub API
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: AdityaMMantri
+        run: python scripts/generate_language_stack.py
+
+      - name: Commit updated SVG if it changed
+        run: |
+          if git diff --quiet -- assets/language-stack.svg; then
+            echo "Language statistics have not changed."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/language-stack.svg
+          git commit -m "chore: update language stack statistics"
+          git push
